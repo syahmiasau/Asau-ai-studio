@@ -4,7 +4,9 @@ Studio video promosi untuk penjual online. Gambar produk dan klip video digabung
 
 ## Ciri
 
-- Sehingga 8 babak gambar atau klip video, dengan teks, harga dan ajakan membeli
+- Lapan jenis video: promosi, cerita, sebelum dan selepas, 3 sebab, cara guna, tawaran, koleksi, di sebalik tabir
+- Banyak video disimpan serentak, dengan salinan dan padam
+- Sehingga 20 babak gambar, klip video atau teks sahaja, dengan potongan masa klip
 - Tiga gaya, warna jenama, dan saiz 9:16, 4:5 atau 1:1
 - Muzik dijana dalam aplikasi, rakaman suara atau audio yang dimuat naik
 - Skrip, kapsyen dan prompt klip ditulis AI
